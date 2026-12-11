@@ -20,7 +20,7 @@ A modern blogging web application built with **Laravel 13**, **Livewire 4**, and
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/zavic/laravel-blog-php.git](https://github.com/zavic/laravel-blog-php.git)
+   git clone https://github.com/zavic/laravel-blog-php.git
    cd laravel-blog-php
 
 2. **Setup the project**
